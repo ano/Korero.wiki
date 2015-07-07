@@ -1,4 +1,4 @@
-# Kia Orana and Welcome to the Korero wiki!
+### Installation Instructions
 
 * Download the zip file
 * Create a MySQL Database for the web application
